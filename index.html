@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenya News 1</title>
+    <meta name="description" content="Latest news, politics, business, and sports from Kenya.">
+
+    <style>
+        /* where you include css */
+      body  *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+       
+      
+        header {
+            background-color: var(--bg-white);
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 15px;
+        }
+
+        .top-bar{
+            background-color: purple;
+            color: black;
+            padding: 5px 20px;
+            font-size: 20PX;
+            text-align: center;
+            margin: 0;
+        }
+        
+        .heading{
+            display: flex;
+            background-color: black;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            letter-spacing: -0.5px;
+        }
+
+        .logo OL {
+            color:white;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.2rem;
+        }
+
+       
+        nav ul {
+            display: flex;
+            gap: 25px;
+            text-align-last: center;
+            list-style: none;
+            color:white ;
+        }
+
+        
+        .main-content {
+            max-width: 1400px;
+            margin: 40px auto;
+            padding: 0 5%;
+            display: grid;
+            gap: 40px;
+        }
+
+
+           .sub-title {
+            font-size: 15px;
+            color: red;
+            background-color: rgb(0, 250, 250);
+            margin-bottom: 25px;
+            border-left: 5px solid var(--secondary-color);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .all-news {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .news-card {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            background-color: khaki;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            margin-top: 2px;
+            margin-left: 1px;
+            margin-right: 1px;
+        }
+
+
+        .card-image {
+            position: relative;
+            overflow: hidden;
+            height: 200px;
+        }
+
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+
+        .card-tittle-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: rgba(0, 0, 0, 0.97);
+            color: rgb(247, 247, 247);
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .card-content {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .card-meta {
+            color: red;
+            font-weight: bold;
+            font-size: 20px;
+            text-decoration: underline;
+        }
+
+        .card-footer {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            --text-light:#666666;
+        }
+
+        
+
+        .card-news {
+            font-size: 0.95rem;
+            color: black;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .read {
+            color: rgb(76, 124, 212);
+            font-weight: 700;
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+        }
+   
+
+       
+        footer {
+            background-color: purple;
+            padding: 60px 0 20px;
+            margin-top: 5px;
+        }
+
+        .footer-text {
+            margin: 2px;
+            padding: 0 5%;
+            color: black;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            font-size: 14px;
+        }
+
+        .text1 {
+            text-align: center;
+            color: yellowgreen;
+            border-top: none;
+            font-size: 15px;
+            font-style: italic;
+            font-weight: bold;
+            border-right: 10px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+         Kenya | Monday, February 02, 2025
+    </div>
+
+    
+    <header>
+        <div class="heading">
+            <a class="logo">
+                <div class="logo-icon">KN1</div>
+                <ol>KENYA NEWS 1</ol>
+
+            </a>
+            <nav>
+                <ul>
+                     <li>Home</li>
+                    <li>Business</li>
+                    <li>Sports</li>
+                    <li>Politics</li>
+                    <li>Technology</li>
+                    <li>Entertainment</li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <div class="Main content">
+            <section class="news-first">
+                <div class="sub-title">
+                    <h1>Latest Headlines</h1>
+                </div>
+                <div class="all-news">
+                    <!--Article 1 -->
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Politics</nav>
+                            <img src="Ruto.jpeg" alt="Judiciary news">
+
+                        </div>
+                        <div class="card-content">
+                             <div class="card-meta">
+                                <time>Court</time>
+                            </div>
+                            <h3 class="card-title">Judiciary;</h3>
+                            <p class="card-news">Ruto: Expansion of the Judiciary will reduce backlog of court cases</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>2 hours ago</time> 
+                            </div>
+                    </article>
+
+                    
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Sports</nav>
+                            <img src="Harambee stars.jpg" alt="Football Stadium">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>Sports Desk</time>
+                            </div>
+                            <h3 class="card-title">Harambee Stars Prepares for World Cup Qualifiers;</h3>
+                            <p class="card-news">The national team has entered camp in preparation for the upcoming clash against Ivory Coast.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>3 hours ago</time> 
+                            </div>
+                    </article>
+
+                    
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Business</nav>
+                            <img src="market.jpg" alt="Stock Market">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>Market</time>
+                            </div>
+                            <h3 class="card-title">Government suport to businessmen;</h3>
+                            <p class="card-news">Small business owners gets support from the government.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>50 mins ago</time> 
+                            </div>
+                    </article>
+
+                    
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Technology</nav>
+                            <img src="AI.jpeg" alt="AI news">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>AI</time>
+                            </div>
+                            <h3 class="card-title">GenZ power;</h3>
+                            <p class="card-news">How AI has handed Gen Z the keys to political power.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>30 mins ago</time> 
+                            </div>
+                    </article>
+
+                    
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Health</nav>
+                            <img src="KMPDU-Doctors-strike-og_image.webp" alt="Hospital">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>8 hours ago</time> &bullet; <time>Doctors strike</time>
+                            </div>
+                            <h3 class="card-title">KNH Expands Cancer Treatment Wing;</h3>
+                            <p class="card-news">Kiambu doctors call off strike after 151 days.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>6 hours ago</time> 
+                            </div>
+                    </article>
+
+                    
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Environment</nav>
+                            <img src="tree hugging.jpeg" alt="Tree hugging news">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>Trees</time>
+                            </div>
+                            <h3 class="card-title">Tree hugging challanges;</h3>
+                            <p class="card-news">Many kenyan are showing love the environment specifically trees by engaging themselves in hugging treees.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>2 weeks ago</time> 
+                            </div>
+                    </article>
+
+                   
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Education</nav>
+                            <img src="salasiya.jpeg" alt="Students">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>Education News</time>
+                            </div>
+                            <h3 class="card-title">Days schools' in Mumias;</h3>
+                            <p class="card-news">Matters concerning education is that school fees in day secondary schools in Mumias East have been reduced to ksh.1000.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>32 mins ago</time> 
+                            </div>
+                    </article>
+
+                    
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Travel</nav>
+                            <img src="Screenshot_20260126-140735~2.png" alt="comfort">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>Travel news</time>
+                            </div>
+                            <h3 class="card-title">Travel in comfort;</h3>
+                            <p class="card-news">International travelers praise the pristine comfort and hospitality when travelling across the country.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>4 hours ago</time> 
+                            </div>
+                    </article>
+
+                 
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Agriculture</nav>
+                            <img src="ferterlizers.jpeg" alt="Farm">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>Agri-farming</time>
+                            </div>
+                            <h3 class="card-news">Subsidized Fertilizer Distribution Begins;</h3>
+                            <p class="card-excerpt">Farmers in Rift Valley can now access subsidized inputs at designated depots.</p>
+                            <a class="read">Read more</a>
+                        </div> <div class="card-footer">
+                                <time>6 hours ago</time> 
+                            </div>
+                    </article>
+
+                       
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-title-badge">Infrastructure</nav>
+                            <img src="expansion.jpg" alt="Highway">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>Infra-improvement</time>
+                            </div>
+                            <h3 class="card-title">Nairobi-Nakuru Highway Expansion 60% Complete;</h3>
+                            <p class="card-news">The dual-carriage project is expected to ease traffic along the busy route.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>22 mins ago</time> 
+                            </div>
+                    </article>
+
+                    
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Entertainment</nav>
+                            <img src="musics.png" alt="Concert night">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>The Entertainment time</time>
+                            </div>
+                            <h3 class="card-title">Kamba's Night Festival dates Announced;</h3>
+                            <p class="card-news">Top local artists set to headline the one-night event at Dalton.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>20 mins ago</time> 
+                            </div>
+                    </article>
+
+                                 
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Energy</nav>
+                            <img src="kengen.avif" alt="Solar Panels">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>Energy Sector</time>
+                            </div>
+                            <h3 class="card-title">KenGen Unveils New Geothermal Plant;</h3>
+                            <p class="card-news">The project aims to boost the country's renewable energy capacity significantly.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>1 day ago</time> 
+                            </div>
+                    </article>
+
+                    
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Crime</nav>
+                            <img src="crime cartels.webp" alt="Police Car">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>Crime attack</time>
+                            </div>
+                            <h3 class="card-title">Police Crack Down on Matatu Cartels;</h3>
+                            <p class="card-news">Operation launched in CBD to restore order in public transport sector.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>20 hours ago</time> 
+                            </div>
+                    </article>
+
+
+                    
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Social</nav>
+                            <img src="tax.jpg" alt="Crowd">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>Social Talk</time>
+                            </div>
+                            <h3 class="card-title">Kenyans React to New Social Media Tax;</h3>
+                            <p class="card-news">Mixed reactions as the digital economy bill proposes a levy on internet data.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>3 days ago</time> 
+                            </div>
+                    </article>
+
+                   
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Wildlife</nav>
+                            <img src="elephant.jpeg" alt="Elephant">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>Wildlife</time>
+                            </div>
+                            <h3 class="card-title">Elephant Translocation to Tsavo Successful;</h3>
+                            <p class="card-news">KWS moves 50 elephants to reduce human-wildlife conflict in Laikipia.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>2 days ago</time> 
+                            </div>
+                    </article>
+
+                    
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Fashion</nav>
+                            <img src="kitenge.jpeg" alt="Fashion Show">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>Style Kenya</time>
+                            </div>
+                            <h3 class="card-title">kenya Fashion Week Celebrates Local Designers;</h3>
+                            <p class="card-news">Kitenge fabrics take center stage at this year's annual showcase.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>5 hours ago</time> 
+                            </div>
+                    </article>
+
+                    
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Sports</nav>
+                            <img src="Eliud-Kipchoge-world-Record-Berlin.jpg" alt="Marathon">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>Athletics</time>
+                            </div>
+                            <h3 class="card-title">Kenyan Runner Wins Berlin Marathon;</h3>
+                            <p class="card-news">Eliud Kipchoge's successor sets a new course record in Germany.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>4 weeks ago</time> 
+                            </div>
+                    </article>
+
+                    
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Family</nav>
+                            <img src="Famil.jpeg" alt="Death">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>Family in pain</time>
+                            </div>
+                            <h3 class="card-title">Amother mourns her children;</h3>
+                            <p class="card-news">Death days before US return: 10 things we know about siblings who died in Gilgil crash.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>2 days ago</time> 
+                            </div>
+                    </article>
+
+                  
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Housing</nav>
+                            <img src="Capture-34.png" alt="Housing news">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>Affordable Housings programme</time>
+                            </div>
+                            <h3 class="card-title">Affordable Housing in Kenya;</h3>
+                            <p class="card-news">The Affordable Housing Program addresses this gap by offering Social Housing for individuals in Kenya.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>40 mins ago</time> 
+                            </div>
+                    </article>
+
+                    
+                    <article class="news-card">
+                        <div class="card-image">
+                            <nav class="card-tittle-badge">Motoring</nav>
+                            <img src="bikes.jpg" alt="Electric Bikes">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <time>AutoTech </time>
+                            </div>
+                            <h3 class="card-title">Electric Boda Bodas Program Launched;</h3>
+                            <p class="card-news">President Ruto launched a clean energy initiative to reduce emissions in the transport sector.</p>
+                            <a class="read">Read more</a>
+                        </div>
+                         <div class="card-footer">
+                                <time>7 hours ago</time> 
+                            </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+ 
+    <footer>
+        <div class="footer-text">
+            <div class="footer-bottom">
+                <h3>About Kenya News 1</h3>
+                <p1 style="font-size: 0.9rem; line-height: 1.6;">Kenya's most trusted source for all news, analysis, and entertainment. We bring you the stories and that shape the nation.</p1>
+            </div>  
+        </div>
+            <div class="text1">
+                <p>&copy;Directed by Amos Yumaa Reg No.Sc153/3735/2023</p>
+                <a href="mailto:amosyumaa02@gmail.com">My Email</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
